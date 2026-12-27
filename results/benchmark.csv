@@ -1,0 +1,22 @@
+dataset,method,acc_mean,acc_std,nmi_mean,nmi_std
+Iris,K-Means (unsupervised),88.75,1.09,0.7439,0.0172
+Iris,Nearest centroid,91.86,2.58,0.7923,0.0445
+Iris,5-NN,94.47,2.12,0.8446,0.0389
+Iris,Logistic regression,89.64,2.56,0.7599,0.0335
+Iris,NA-SSIFCM-MLW,96.42,0.65,0.8759,0.0177
+Iris,NA-SSIFCM-MLW + LAFW,95.86,0.87,0.8651,0.0227
+Iris,NA-SSIFCM-MLW ensemble,96.42,0.65,0.8759,0.0177
+Wine,K-Means (unsupervised),94.93,0.9,0.8404,0.0235
+Wine,Nearest centroid,94.65,1.53,0.8228,0.0379
+Wine,5-NN,94.3,1.88,0.8154,0.0447
+Wine,Logistic regression,96.53,1.23,0.8691,0.0338
+Wine,NA-SSIFCM-MLW,92.75,0.75,0.7856,0.0157
+Wine,NA-SSIFCM-MLW + LAFW,92.72,0.82,0.7852,0.017
+Wine,NA-SSIFCM-MLW ensemble,92.75,0.75,0.7856,0.0157
+Breast Cancer,K-Means (unsupervised),93.04,0.43,0.633,0.0164
+Breast Cancer,Nearest centroid,93.98,0.83,0.6696,0.0355
+Breast Cancer,5-NN,95.31,0.51,0.7323,0.0233
+Breast Cancer,Logistic regression,94.84,0.79,0.7272,0.0324
+Breast Cancer,NA-SSIFCM-MLW,94.76,0.54,0.7188,0.0217
+Breast Cancer,NA-SSIFCM-MLW + LAFW,94.4,0.51,0.7059,0.0204
+Breast Cancer,NA-SSIFCM-MLW ensemble,94.76,0.54,0.7188,0.0217

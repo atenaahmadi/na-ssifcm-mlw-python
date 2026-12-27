@@ -1,5 +1,6 @@
 # NA-SSIFCM-MLW in Python
 
+[![tests](https://github.com/atenaahmadi/na-ssifcm-mlw-python/actions/workflows/tests.yml/badge.svg)](https://github.com/atenaahmadi/na-ssifcm-mlw-python/actions/workflows/tests.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](pyproject.toml)
 
 Neighborhood-aware semi-supervised intuitionistic fuzzy clustering with sample, feature and cluster weighting, plus an experimental extension: **Local Adaptive Feature Weighting (LAFW)**.
